@@ -1,97 +1,66 @@
-<h1 align="center">Hi 👋, I'm Bassam Mohamed</h1>  
-<h3 align="center">.NET Developer | Software Engineer</h3>  
+# Hi 👋, I'm Bassam Mohamed
 
----
+### .NET Backend Developer | Software Engineer
 
-## 📝 About Me  
-Enthusiastic and motivated **.NET Developer** with experience in designing and building scalable **web applications, APIs, and enterprise solutions**.  
-Skilled in **ASP.NET Core, SQL Server, EF Core**, and modern architectures (**Clean, Onion, 3-Tier, N-Tier**).  
-I focus on **code quality, testing, and performance optimization** while adapting quickly to new technologies.  
+I'm a .NET Backend Developer passionate about designing and building scalable APIs, web applications, and backend systems.
 
----
+I focus on writing clean, maintainable code and applying software engineering principles to solve real-world problems.
 
-## 🛠 Tech Stack & Tools  
+## 🛠️ Technical Skills
 
-### 🔹 Backend  
-![C#](https://img.shields.io/badge/C%23-239120?logo=c-sharp&logoColor=white)  
-![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white)  
-![Entity Framework](https://img.shields.io/badge/Entity%20Framework-512BD4?logo=dotnet&logoColor=white)  
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white)  
+**Backend Development**
+- C#, .NET, ASP.NET Core Web API, ASP.NET Core MVC
+- RESTful APIs, Entity Framework Core, LINQ
 
-### 🔹 Architectures & Patterns  
-![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-000000?logo=archlinux&logoColor=white)  
-![Onion Architecture](https://img.shields.io/badge/Onion%20Architecture-6A1B9A?logo=graphql&logoColor=white)  
-![3-Tier](https://img.shields.io/badge/3--Tier-1565C0?logo=blueprint&logoColor=white)  
-![N-Tier](https://img.shields.io/badge/N--Tier-283593?logo=googlecloud&logoColor=white)  
+**Databases**
+- SQL Server, Database Design, Relationships
 
-### 🔹 DevOps & Cloud  
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)  
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)  
-![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)  
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&logoColor=white)  
-![CI/CD](https://img.shields.io/badge/CI%2FCD-4285F4?logo=githubactions&logoColor=white)  
+**Architecture & Design**
+- Onion Architecture, Clean Architecture, N-Tier Architecture
+- Repository Pattern, Unit of Work, Dependency Injection
 
-### 🔹 Testing & API Tools  
-![xUnit](https://img.shields.io/badge/xUnit-512BD4?logo=nuget&logoColor=white)  
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?logo=swagger&logoColor=black)  
-![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)  
+**Testing & API Tools**
+- xUnit, FakeItEasy, Swagger
+- Unit Testing, Integration Testing
 
-### 🔹 Frontend  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)  
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)  
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white)  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)  
+**DevOps & Tools**
+- Git, GitHub, Docker, GitHub Actions, CI/CD
+- Serilog
 
----
+## 🚀 Featured Projects
 
-## 📌 Featured Projects  
+### 🏭 Integra ERP – Manufacturing ERP API
+A manufacturing-oriented ERP system covering purchasing, inventory, warehouse transfers, production, sales, invoicing, payments, and accounting.
 
-### 🛒 [Souq – E-Commerce Platform](https://github.com/Bassammohamed1/Souq)  
-- Real-time chat with **SignalR**, smart search, wishlist & cart  
-- Admin dashboard with **analytics** & role management  
-- Payment integration with **PayPal, Stripe, COD**  
-- 🔗 [Live Demo](https://souq.runasp.net/)  
+**Highlights:** Onion Architecture, business workflows, automated unit and integration testing, Docker, GitHub Actions.
 
----
+[GitHub Repository](https://github.com/Bassammohamed1/IntegraERP-API)
 
-### 🎬 [Aflamak – Streaming Platform](https://github.com/Bassammohamed1/Aflamak)  
-- Streaming **films, TV shows, Ramadan specials**  
-- **Advanced filtering & bilingual search** (AR/EN)  
-- Role-based admin panel  
-- 🔗 [Live Demo](https://aflamak.runasp.net/)  
+### 🛒 Souq – E-Commerce Platform
+A feature-rich e-commerce application with payment integrations, real-time communication, promotions, and product discovery.
 
----
+**Highlights:** PayPal, Stripe, SignalR, smart search, wishlist, shopping cart, analytics dashboard.
 
-### 🧠 [Possible – Learning Difficulties Detection API](https://github.com/Bassammohamed1/PossibleAPI)  
-- AI-powered detection for **reading, writing, arithmetic & ADHD**  
-- **Real-time updates** with SignalR, secured with **JWT**  
-- Fully tested with **xUnit** + documented with **Swagger**  
+[GitHub Repository](https://github.com/Bassammohamed1/Souq) | [Live Demo](https://souqq.runasp.net)
 
----
+### 🎬 Aflamak – Media Platform
+A media management platform for films and TV shows, with Arabic and English search and content management.
 
-### 🚇 [Egypt Metro API](https://github.com/Bassammohamed1/EgyptMetroAPI)  
-- Manage **metro lines & stations**  
-- **Nearest station detection** + route calculation with **time & cost**  
-- Secure with JWT + Swagger documentation  
+**Highlights:** Bilingual search, advanced filtering, content relationships, role-based administration.
 
----
+[GitHub Repository](https://github.com/Bassammohamed1/Aflamak) | [Live Demo](https://aflamak.runasp.net)
 
-## 📫 Connect with Me  
-<p align="center">
-  <a href="mailto:Bassammohamed1009@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/bassam-mohamed-52b110262/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://bassammohamed1.github.io/My-Portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-blueviolet?logo=google-chrome&logoColor=white" />
-  </a>
-  <a href="https://github.com/Bassammohamed1">
-    <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white" />
-  </a>
-</p>  
+### 🧠 Possible – Learning Assessment API
+An API designed to support specialists in managing children's profiles, assessments, test results, and learning progress.
 
----
+**Highlights:** JWT Authentication, SignalR, assessment management, automated unit testing.
 
-⭐ *Always open to collaboration, learning, and building impactful solutions.*  
+[GitHub Repository](https://github.com/Bassammohamed1/Possible-API)
+
+## 📫 Connect With Me
+
+- **LinkedIn:** https://www.linkedin.com/in/bassam-mohamed-52b110262/
+- **Portfolio:** https://bassammohamed1.github.io/My-Portfolio/portfolio.html
+- **Email:** Bassammohamed1009@gmail.com
+
+⭐ Always interested in learning, building, and collaborating on challenging software projects.
